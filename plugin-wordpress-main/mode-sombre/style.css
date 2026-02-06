@@ -1,0 +1,27 @@
+/* Style du bouton flottant */
+.mms-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 15px;
+    border-radius: 50%;
+    border: none;
+    background: #333;
+    color: white;
+    cursor: pointer;
+    z-index: 10000;
+    font-size: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Les couleurs du mode sombre */
+/* On cible le body quand il possède la classe .dark-mode */
+body.dark-mode {
+    background-color: #1a1a1a !important;
+    color: #f0f0f0 !important;
+}
+
+
+body.dark-mode h1, body.dark-mode h2, body.dark-mode p {
+    color: #ffffff !important;
+}

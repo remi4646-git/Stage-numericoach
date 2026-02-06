@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<!-- ===================== HEAD ===================== -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BUSY BAR - Landing Page Formation Believemy</title>
+    <link rel="stylesheet" href="src/css/output.css">
+</head>
+
+<body>
+
+    <!-- ===================== BACKGROUND VIDEO ===================== -->
+    <video src="/src/assets/images/welcome.mp4" autoplay loop muted
+           class="absolute -z-10 object-cover w-full h-screen"></video>
+
+    <!-- ===================== MAIN CONTAINER ===================== -->
+    <main class="container mx-auto min-h-screen flex flex-col">
+
+        <!-- ===================== HEADER / NAVIGATION ===================== -->
+        <header class="flex items-center justify-between pt-5">
+            <nav>
+                <ul class="flex gap-5 text-gray-500">
+                    <li class="font-bold text-white">BUSY Bar</li>
+                    <li><a href="#" class="underline">Boutique</a></li>
+                    <li><a href="#" class="underline">Téléchargements</a></li>
+                    <li><a href="#" class="underline">Blog</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Badge -->
+            <a href="#">
+                <img src="/src/assets/images/badge.svg" alt="Badge" 
+                     class="w-52 grayscale-100 hover:grayscale-0 duration-200 hover:-translate-y-1">
+            </a>
+        </header>
+
+        <!-- ===================== HERO SECTION ===================== -->
+        <section class="flex mt-[40vh] mx-auto flex-col max-w-125 text-xl grow">
+            <p class="text-xl text-center">
+                <span class="font-bold">BUSY Bar</span> est un outil de productivité multifonction doté d’un écran LED à pixels.
+                Un minuteur de concentration avec une fonction de blocage des distractions sur votre téléphone et votre PC.
+                Entièrement personnalisable, open source et compatible avec les maisons intelligentes.
+            </p>
+
+            <!-- Call To Action -->
+            <button class="bg-orange-500 text-white py-4 px-14 rounded-lg hover:bg-black duration-300 cursor-pointer mx-auto block mt-10">
+                Acheter
+            </button>
+        </section>
+
+        <!-- ===================== FEATURES GRID ===================== -->
+        <div class="grid grid-cols-4 gap-8 mt-20 pb-5">
+            
+            <!-- Feature 1 -->
+            <div class="flex flex-col items-center text-center"> 
+                <img src="/src/assets/images/feature-one.svg" alt="Icône Productivité" class="w-16 h-16 mb-4">
+                <h3 class="text-xl font-bold mb-1.5">Outil de productivité</h3>
+                <div class="text-gray-400 text-sm">
+                    Blocage des distractions, message BUSY personnalisé, minuteur de concentration.
+                </div>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="flex flex-col items-center text-center"> 
+                <img src="/src/assets/images/feature-two.svg" alt="Icône Écran" class="w-16 h-16 mb-4">
+                <h3 class="text-xl font-bold mb-1.5">Écran LED</h3>
+                <div class="text-gray-400 text-sm">
+                    Affichage de pixels personnalisable pour montrer votre état de concentration.
+                </div>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="flex flex-col items-center text-center"> 
+                <img src="/src/assets/images/feature-three.svg" alt="Icône Open Source" class="w-16 h-16 mb-4">
+                <h3 class="text-xl font-bold mb-1.5">Open Source</h3>
+                <div class="text-gray-400 text-sm">
+                    Compatible avec la domotique et entièrement modifiable par la communauté.
+                </div>
+            </div>
+
+            <!-- Feature 4 -->
+            <div class="flex flex-col items-center text-center"> 
+                <img src="/src/assets/images/feature-four.svg" alt="Icône Multiplateforme" class="w-16 h-16 mb-4">
+                <h3 class="text-xl font-bold mb-1.5">Multiplateforme</h3>
+                <div class="text-gray-400 text-sm">
+                    Synchronisation fluide entre votre téléphone, votre PC et vos objets connectés.
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- ===================== DEMO SECTION ===================== -->
+    <section class="flex h-screen bg-black text-white">
+        
+        <!-- Text Content -->
+        <div class="w-1/2 flex items-center p-20">
+            <div>
+                <h2 class="text-5xl font-bold leading-tight">Montrez que vous êtes occupé</h2>
+                <p class="text-xl mt-5 text-gray-300">
+                    Empêchez les autres d'interrompre votre concentration profonde.
+                </p>
+                
+                <!-- Demo Item 1 -->
+                <div class="mt-10">
+                    <div class="flex items-center gap-4">
+                        <img src="/src/assets/images/demo-one.png" alt="Démo 1" class="w-16 h-16 object-contain">
+                        <h3 class="text-xl font-bold">Activation instantanée</h3>
+                    </div>
+                    <p class="text-sm text-gray-400 mt-2">
+                        Activez ou arrêtez le statut BUSY manuellement avec un gros bouton.
+                    </p>
+                </div>
+
+                <!-- Demo Item 2 -->
+                <div class="mt-8">
+                    <div class="flex items-center gap-4">
+                        <img src="/src/assets/images/demo-two.png" alt="Démo 2" class="w-16 h-16 object-contain">
+                        <h3 class="text-xl font-bold">Régler un minuteur</h3>
+                    </div>
+                    <p class="text-sm text-gray-400 mt-2">
+                        Utilisez la molette pour définir un compte à rebours précis.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Video Content -->
+        <div class="w-1/2 relative overflow-hidden"> 
+            <video src="/src/assets/images/busy.mp4" autoplay loop muted
+                   class="absolute top-0 left-0 object-cover w-full h-full"></video>
+        </div>
+
+    </section>
+
+</body>
+</html>
