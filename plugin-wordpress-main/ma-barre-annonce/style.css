@@ -1,0 +1,17 @@
+.ma-barre-annonce {
+    background-color: #ff4757; /* Rouge corail */
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    font-family: sans-serif;
+    font-weight: bold;
+    width: 100%;
+    z-index: 9999;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Optionnel : un petit effet au survol */
+.ma-barre-annonce:hover {
+    background-color: #e84118;
+    cursor: pointer;
+}
